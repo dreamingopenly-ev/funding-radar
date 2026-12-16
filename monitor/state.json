@@ -1,0 +1,72 @@
+{
+ "ecf-culture-solidarity": {
+  "hash": "ae82660d1f7605b870e19f4090c10bc5c2f4113c",
+  "checked": "2026-12-16T23:14:31+00:00"
+ },
+ "eyf": {
+  "error": "403 Client Error: Forbidden for url: https://www.coe.int/en/web/european-youth-foundation/calls"
+ },
+ "allianz-foundation": {
+  "hash": "58eaf301c04b2beeadfed976dc797c36c6ace709",
+  "checked": "2026-12-16T23:14:39+00:00"
+ },
+ "civitates": {
+  "hash": "0444f124f0bf1df9dbc22d3d79dfe276e44fb401",
+  "checked": "2026-12-16T23:14:44+00:00"
+ },
+ "guerrilla-foundation": {
+  "hash": "3c8ed909337ceb592198c58888b354a615bb43fa",
+  "checked": "2026-12-16T23:14:49+00:00"
+ },
+ "bosch-stiftung": {
+  "hash": "6a5e6f9fa0e91341cf0d0d937c44733629402342",
+  "checked": "2026-12-16T23:14:54+00:00"
+ },
+ "stiftung-evz": {
+  "hash": "e1b1f6f2b5746c40aac51338f3b22533a78eef66",
+  "checked": "2026-12-16T23:14:59+00:00"
+ },
+ "amadeu-antonio": {
+  "hash": "3fa47fe01f584e5313dd549d08588040cbbe3a9f",
+  "checked": "2026-12-16T23:15:05+00:00"
+ },
+ "postcode-lotterie": {
+  "hash": "ac01bf71e3bf5a0b31959a03f30fb1de2ff3edf1",
+  "checked": "2026-12-16T23:15:11+00:00"
+ },
+ "fonds-soziokultur-apf": {
+  "hash": "406e1d52f45ca6d44022a5bda0b727b27262f6f3",
+  "checked": "2026-12-16T23:15:18+00:00"
+ },
+ "fonds-soziokultur-u25": {
+  "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+  "checked": "2026-12-16T23:15:23+00:00"
+ },
+ "nrw-mso": {
+  "hash": "0f988533944da4853ea075ecb8df6411f545933f",
+  "checked": "2026-12-16T23:15:29+00:00"
+ },
+ "berlin-partizipation": {
+  "hash": "fb89c330308823ee4f99692425fef43cdaf1b33e",
+  "checked": "2026-12-16T23:15:37+00:00"
+ },
+ "berlin-pankow-mso": {
+  "hash": "5678c6452f0a40b30537d44accadd9327291a831",
+  "checked": "2026-12-16T23:15:43+00:00"
+ },
+ "berlin-lichtenberg-mso": {
+  "error": "404 Client Error: Not Found for url: https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/beauftragte/integration/artikel.1413264.php"
+ },
+ "berlin-steglitz-mso": {
+  "hash": "5fe014c7de14631eb1aa8cf719488d90ee43ce3c",
+  "checked": "2026-12-16T23:15:50+00:00"
+ },
+ "fondation-de-france": {
+  "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+  "checked": "2026-12-16T23:15:55+00:00"
+ },
+ "gulbenkian-civil-society": {
+  "hash": "be436822ce22fd1ab3897f306a7b04cf157be047",
+  "checked": "2026-12-16T23:16:01+00:00"
+ }
+}

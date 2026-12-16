@@ -1,3 +1,170 @@
 # Calls found by the local AI monitor. ADMIN: change "status: pending" to "approved" or "rejected".
 # Approved calls appear on the site at the next refresh. Rejected ones are never suggested again.
-[]
+- id: ecf-culture-solidarity-541ff920
+  status: pending
+  funder: ecf-culture-solidarity
+  funder_name: European Cultural Foundation – Culture of Solidarity
+  title: Culture Helps Solidarity
+  url: https://culturehelpssolidarity.eu
+  deadline: null
+  rolling: true
+  who_can_apply: Ukrainian cultural professionals and civil society actors
+  eligible_countries:
+  - UA
+  - EU
+  - Europe
+  amount: €2 million total
+  summary: A programme supporting Ukrainian cultural professionals through over 20 open calls to foster cross-border collaboration
+    and cultural integration with displaced communities and veterans.
+  found_at: '2026-12-17'
+- id: allianz-foundation-41581c6e
+  status: pending
+  funder: allianz-foundation
+  funder_name: Allianz Foundation
+  title: Grants
+  url: https://allianzfoundation.org/grants/
+  deadline: null
+  rolling: true
+  who_can_apply: civil society, ecological, cultural and artistic backgrounds
+  eligible_countries:
+  - Europe
+  amount: null
+  summary: The foundation provides grants to initiatives focusing on civil society, ecology, culture, and the arts, with an
+    emphasis on projects pursuing systemic change.
+  found_at: '2026-12-17'
+- id: allianz-foundation-0721ffd9
+  status: pending
+  funder: allianz-foundation
+  funder_name: Allianz Foundation
+  title: Hubs
+  url: https://allianzfoundation.org/hubs/
+  deadline: null
+  rolling: true
+  who_can_apply: pathbreaking organisations from civil society, arts & culture and climate action
+  eligible_countries:
+  - Europe
+  amount: null
+  summary: A network supporting pathbreaking organisations across the European continent in the fields of civil society, arts,
+    culture, and climate action.
+  found_at: '2026-12-17'
+- id: amadeu-antonio-d8086396
+  status: pending
+  funder: amadeu-antonio
+  funder_name: Amadeu Antonio Stiftung
+  title: Funding for projects against right-wing extremism, racism, and anti-Semitism
+  url: https://www.amadeu-antonio-stiftung.de/en/funding-criteria/
+  deadline: '2027-01-31'
+  rolling: false
+  who_can_apply: Non-profit corporations, registered associations (e.V.), municipalities, youth facilities, religious communities,
+    schools, community foundations, and commissioners for integration.
+  eligible_countries:
+  - DE
+  amount: Up to 2,500 EUR (small projects) or more in exceptional cases.
+  summary: The foundation funds projects addressing right-wing extremism, racism, and anti-Semitism, focusing on local challenges,
+    human rights, and democratic civil society, primarily within Germany.
+  found_at: '2026-12-17'
+- id: postcode-lotterie-7973bd35
+  status: pending
+  funder: postcode-lotterie
+  funder_name: Deutsche Postcode Lotterie
+  title: Förderung beantragen
+  url: https://postcode-lotterie.my.site.com/s/login/?ec=302&startURL=%2Fs%2F
+  deadline: '2027-03-31'
+  rolling: false
+  who_can_apply: established non-profit organizations with at least €100,000 in annual fundraising revenue
+  eligible_countries:
+  - DE
+  amount: 25,000 - 100,000 EUR
+  summary: Project-independent funding for established non-profit organizations working for people, nature, and social cohesion,
+    with a focus on trust-based funding and social or ecological impact.
+  found_at: '2026-12-17'
+- id: fonds-soziokultur-apf-df3bbd34
+  status: pending
+  funder: fonds-soziokultur-apf
+  funder_name: Fonds Soziokultur – Allgemeine Projektförderung
+  title: Allgemeine Projektförderung
+  url: https://antragsportal.fonds-soziokultur.de/login/
+  deadline: '2027-05-02'
+  rolling: false
+  who_can_apply: NGOs, associations, collectives, or informal groups
+  eligible_countries:
+  - DE
+  amount: null
+  summary: Funding for participatory socio-cultural projects that involve local people in the conception and execution of
+    projects addressing social or political themes through cultural methods.
+  found_at: '2026-12-17'
+- id: nrw-mso-f812781b
+  status: pending
+  funder: nrw-mso
+  funder_name: NRW – Förderung von Migrantenselbstorganisationen
+  title: Förderung von Migrantenselbstorganisationen (Anschubförderung, Einzelprojektförderung, Partnerprojektförderung)
+  url: https://recht.nrw.de/lmi/owa/br_bes_text?anw_nr=1&gld_nr=2&ugl_nr=26&bes_id=39750&menu=0&sg=0&aufgehoben=N&keyword=selbstorganisationen#det0#det0
+  deadline: null
+  rolling: true
+  who_can_apply: Migrantenselbstorganisationen (MSO) / Vereine
+  eligible_countries:
+  - DE
+  amount: null
+  summary: 'The state of North Rhine-Westphalia provides funding for migrant self-organizations through three types of grants:
+    start-up funding, individual project funding, and partner project funding.'
+  found_at: '2026-12-17'
+- id: berlin-partizipation-e859a448
+  status: pending
+  funder: berlin-partizipation
+  funder_name: Berlin – Projektförderung Partizipation, Integration und Migration
+  title: Das Partizipations- und Integrationsprogramm (PartIntP)
+  url: https://www.berlin.de/lb/intmig/projektfoerderung/partizipation/partizipations-und-integrationsprogramm/
+  deadline: null
+  rolling: true
+  who_can_apply: Migrant*innenorganisationen (MOs) and their networks
+  eligible_countries:
+  - DE
+  amount: null
+  summary: A program supporting the equal participation of people with migration and flight backgrounds by funding migrant
+    organizations and their networks to strengthen civil society engagement.
+  found_at: '2026-12-17'
+- id: berlin-partizipation-2a4ca01e
+  status: pending
+  funder: berlin-partizipation
+  funder_name: Berlin – Projektförderung Partizipation, Integration und Migration
+  title: Integrationsfonds – bezirkliches Nachbarschaftsprogramm
+  url: https://www.berlin.de/lb/intmig/projektfoerderung/partizipation/integrationsfonds/
+  deadline: null
+  rolling: true
+  who_can_apply: Organizations supporting people with flight backgrounds in Berlin neighborhoods
+  eligible_countries:
+  - DE
+  amount: null
+  summary: A district-level neighborhood program funding projects that support people with flight backgrounds in settling
+    into Berlin neighborhoods and promoting social cohesion.
+  found_at: '2026-12-17'
+- id: berlin-partizipation-e6471597
+  status: pending
+  funder: berlin-partizipation
+  funder_name: Berlin – Projektförderung Partizipation, Integration und Migration
+  title: 'Der Strukturfonds: Nachhaltige Strukturen und Netzwerke für die Berliner Migrationsgesellschaft'
+  url: https://www.berlin.de/lb/intmig/projektfoerderung/partizipation/strukturfonds/
+  deadline: null
+  rolling: true
+  who_can_apply: Dachverbände von Migrant*innenorganisationen in Berlin
+  eligible_countries:
+  - DE
+  amount: null
+  summary: A fund aimed at strengthening umbrella organizations of migrant organizations in Berlin by supporting stable structures,
+    networks, and visibility.
+  found_at: '2026-12-17'
+- id: gulbenkian-civil-society-7260ca73
+  status: pending
+  funder: gulbenkian-civil-society
+  funder_name: Fundação Calouste Gulbenkian – Civil Society Fund
+  title: Fundo Sociedade Civil (2026–2032)
+  url: https://www.calouste-gulbenkian.pt/fundo-sociedade-civil/
+  deadline: null
+  rolling: true
+  who_can_apply: Organizações da Sociedade Civil (OSC)
+  eligible_countries:
+  - PT
+  amount: 11,3 milhões de euros
+  summary: A fund supporting civil society organizations in Portugal to promote democracy, human rights, and organizational
+    capacity through three main action axes.
+  found_at: '2026-12-17'
