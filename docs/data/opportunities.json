@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T00:19:05+00:00",
+ "generated_at": "2026-12-16T15:21:14+00:00",
  "sources": {
   "curated": "ok (4)",
   "foundations": "ok (0)",
-  "eu_portal": "ok (68)",
+  "eu_portal": "ok (71)",
   "foerderdatenbank": "skipped: weekly source, not a download day",
   "rss": "ok (23)"
  },
- "count": 939,
+ "count": 942,
  "items": [
   {
    "id": "eu-LIFE-2025-CET-EUCF",
@@ -1422,6 +1422,69 @@
    "rolling": false,
    "summary": "Scope: Small-scale Partnerships are designed to widen access to the programme to small-scale actors and individuals who are hard to reach in the fields of school education, adult education, vocational education and training, youth and sport. With lower grant amounts awarded to…",
    "first_seen": "2026-11-27",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-ERASMUS-EDU-2027-POL-EXP-CB",
+   "title": "Capacity building for advisory and support services on evidence-based school improvement",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [],
+   "regions": [],
+   "language": "en",
+   "programme": "Erasmus+ · ERASMUS-EDU-2027-POL-EXP-CB",
+   "deadline": "2027-03-11",
+   "opens": "2026-12-16",
+   "rolling": false,
+   "summary": "Scope: More information about this topic is available in the Call document for European policy experimentations - 1st Call (ERASMUS-EDU-2027-POL-EXP-CB).",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "title": "Developing a European quality assurance framework for educational technology (EdTech)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [],
+   "regions": [],
+   "language": "en",
+   "programme": "Erasmus+ · ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "deadline": "2027-03-11",
+   "opens": "2026-12-16",
+   "rolling": false,
+   "summary": "Scope: More information about this topic is available in the Call document for European policy experimentations - 2nd Call (ERASMUS-EDU-2027-POL-EXP).",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "title": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [],
+   "regions": [],
+   "language": "en",
+   "programme": "Erasmus+ · ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "deadline": "2027-03-11",
+   "opens": "2026-12-16",
+   "rolling": false,
+   "summary": "Scope: More information about this topic is available in the Call document for European policy experimentations - 2nd Call (ERASMUS-EDU-2027-POL-EXP).",
+   "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
   },
   {
