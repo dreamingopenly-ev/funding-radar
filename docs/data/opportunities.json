@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T15:21:14+00:00",
+ "generated_at": "2026-12-16T23:20:46+00:00",
  "sources": {
   "curated": "ok (4)",
   "foundations": "ok (0)",
-  "eu_portal": "ok (71)",
+  "eu_portal": "ok (77)",
   "foerderdatenbank": "skipped: weekly source, not a download day",
   "rss": "ok (23)"
  },
- "count": 942,
+ "count": 948,
  "items": [
   {
    "id": "eu-LIFE-2025-CET-EUCF",
@@ -1561,6 +1561,33 @@
    "last_seen": "2026-12-16"
   },
   {
+   "id": "eu-CERV-2027-CITIZENS-TOWN-NT",
+   "title": "Networks of Towns",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [
+    "culture",
+    "democracy",
+    "inclusion",
+    "migrants",
+    "sustainability"
+   ],
+   "regions": [],
+   "language": "en",
+   "programme": "Citizens, Equality, Rights and Values · CERV-2027-CITIZENS-TOWN-NT",
+   "deadline": "2027-03-17",
+   "opens": "2026-12-17",
+   "rolling": false,
+   "summary": "Expected Impact: • Increased citizen engagement in society, including marginalised and under represented groups and groups at risk of discrimination, and ultimately more active citizen involvement in the democratic life of the Union; • Greater awareness of EU citizenship rights…",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "fdb-9a135feebafcc79605e468df0add8705",
    "title": "Förderung von Maßnahmen der Digitalen Daseinsvorsorge im ländlichen Raum aus dem Fonds für den gerechten Übergang (Digitaledaseinsvorsorgeerlass)",
    "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Sachsen-Anhalt/digitaledaseinsvorsorgeerlass.html",
@@ -1844,6 +1871,128 @@
    "rolling": false,
    "summary": "Scope: Capacity Building in the Field of Vocational Education and Training (VET) This action in the field of Vocational Education and Training supports international cooperation projects based on multilateral partnerships between organisations active in the field of VET in EU…",
    "first_seen": "2026-11-27",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-CERV-2027-EQUAL-LGBTIQ",
+   "title": "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [
+    "democracy",
+    "inclusion",
+    "migrants"
+   ],
+   "regions": [],
+   "language": "en",
+   "programme": "Citizens, Equality, Rights and Values · CERV-2027-EQUAL-LGBTIQ",
+   "deadline": "2027-05-20",
+   "opens": "2026-12-22",
+   "rolling": false,
+   "summary": "Expected Impact: Improved knowledge and awareness of the intersectional discrimination and inequality experienced by LGBTIQ+ people, in particular by transgender and intersex individuals, in employment, education, health and other areas of life, as well as solutions on how to…",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-CERV-2027-EQUAL-RACI-DISC",
+   "title": "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [
+    "democracy",
+    "inclusion"
+   ],
+   "regions": [],
+   "language": "en",
+   "programme": "Citizens, Equality, Rights and Values · CERV-2027-EQUAL-RACI-DISC",
+   "deadline": "2027-05-20",
+   "opens": "2026-12-22",
+   "rolling": false,
+   "summary": "Expected Impact: Increased enforcement of non-discrimination, legislation, policies and practices (including monitoring and reporting); Increased awareness of rights and awareness of biases and stereotypes, and the development of tools to identify and address bias in…",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-CERV-2027-EQUAL-DIVERSITYMGT",
+   "title": "Promoting diversity management and inclusion in public and private sector workplaces.",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [
+    "democracy",
+    "inclusion"
+   ],
+   "regions": [],
+   "language": "en",
+   "programme": "Citizens, Equality, Rights and Values · CERV-2027-EQUAL-DIVERSITYMGT",
+   "deadline": "2027-05-20",
+   "opens": "2026-12-22",
+   "rolling": false,
+   "summary": "Expected Impact: Increased awareness and evidence of the benefits of diversity and inclusion at the workplace; Increased diversity and inclusion at the workplace, supported by stronger links between the academic community, CSOs and the business community; Improved guidance and…",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-CERV-2027-EQUAL-DISA",
+   "title": "Promoting the rights of persons with disabilities.",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [
+    "democracy",
+    "inclusion"
+   ],
+   "regions": [],
+   "language": "en",
+   "programme": "Citizens, Equality, Rights and Values · CERV-2027-EQUAL-DISA",
+   "deadline": "2027-05-20",
+   "opens": "2026-12-22",
+   "rolling": false,
+   "summary": "Expected Impact: Improved knowledge and awareness of the discrimination and barriers faced by persons with disabilities and better promotion of policies and practices to ensure their right to independent living; Increased skills among policy makers and professionals to ensure…",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "eu-CERV-2027-EQUAL-RESTRICTED",
+   "title": "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED",
+   "source": "eu_portal",
+   "source_name": "EU Funding & Tenders Portal",
+   "type": "grant",
+   "scope": [
+    "EU"
+   ],
+   "audiences": [
+    "democracy",
+    "inclusion",
+    "migrants"
+   ],
+   "regions": [],
+   "language": "en",
+   "programme": "Citizens, Equality, Rights and Values · CERV-2027-EQUAL-RESTRICTED",
+   "deadline": "2027-05-20",
+   "opens": "2026-12-22",
+   "rolling": false,
+   "summary": "Expected Impact: Better recognition and response to discrimination against racialised people, migrants, Roma, LGBTIQ+ people and other people belonging to groups at risk of discrimination through strengthened equality measures in public administration; Increased awareness and…",
+   "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
   },
   {
